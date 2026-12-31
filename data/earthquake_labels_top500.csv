@@ -1,5 +1,5 @@
 name;appearances;locations;label;note;context
-Allahu Ekber;5448;13;1;"used during rescues; also trends on other big days such as election day";quake period only
+Allahu Ekber;5448;13;1;used during rescues, also trends on other big days such as election day;quake period only
 #depremzede;3873;13;1;;quake period only
 Başınız;3859;13;1;"probably from ""başınız sağ olsun"" (condolences)";quake period only
 İmar;3360;13;1;;
@@ -8,18 +8,18 @@ Bülent Arınç;3213;13;1;called for postponing the elections because of the ear
 TOKİ;3040;13;1;;
 #uzaktan;2985;13;1;;
 #seferberlik;2878;13;1;;
-Hulki;2838;13;1;"Hulki Cevizoğlu; TV comments comparing the response with 1999; 'Ecevit' trended right after (18-19 Feb)";
+Hulki;2838;13;1;Hulki Cevizoğlu, TV comments comparing the response with 1999, 'Ecevit' trended right after (18-19 Feb);
 Anayasa;2827;13;1;constitution debate on postponing the elections because of the quake (13-18 Feb);quake period only
 Deniz Akkaya;2737;13;1;;quake period only
 Ümit Özdağ;2721;13;1;;quake period only
 #deprem;2648;13;1;;
 Haluk Levent;2530;13;1;;quake period only
 Devlet;2525;13;1;;quake period only
-Tuğrul;2458;13;1;"Tuğrul Selmanoğlu; public reaction to his video about earthquake survivors (12 Feb)";quake period only
+Tuğrul;2458;13;1;Tuğrul Selmanoğlu, public reaction to his video about earthquake survivors (12 Feb);quake period only
 Kızılay;2454;13;1;;quake period only
 #kahramamaras;2387;13;1;;
 Biriz Beraberiz;2333;13;1;;
-Şükriye;2294;13;1;"trended 12-14 Feb; possibly Şükriye Tuncer or Şükriye Tutkun, both in quake-related news";quake period only
+Şükriye;2294;13;1;trended 12-14 Feb, possibly Şükriye Tuncer or Şükriye Tutkun, both in quake-related news;quake period only
 Ahbap;2270;13;1;;quake period only
 Tasmalı;2256;13;?;;
 Oğuzhan Uğur;2167;13;1;;quake period only
@@ -28,144 +28,144 @@ Fatih Altaylı;2156;13;1;;quake period only
 İmam;2118;13;?;;
 #sondakikadeprem;2057;13;1;;
 Devlet Bahçeli;2042;13;1;;quake period only
-Nihat Hatipoğlu;2041;13;;;
+Nihat Hatipoğlu;2041;13;1;;
 14 Şubat;2026;13;0;;
-Canımız Türkiye;2006;13;;;
-#diyanetkapatılsın;1996;13;;;
-Kentsel;1964;13;;;
-Muharrem İnce;1894;13;;;
+Canımız Türkiye;2006;13;1;;
+#diyanetkapatılsın;1996;13;1;;
+Kentsel;1964;13;1;probably 'kentsel dönüşüm' (urban renewal) debate after collapsed buildings, trended 18-23 Feb;
+Muharrem İnce;1894;13;1;;quake period only
 #MiracKandili;1875;13;0;;
-Ömer Çelik;1862;13;;;
+Ömer Çelik;1862;13;1;;quake period only
 #TürkiyeTekYürek;1855;13;1;;
 Tekbir;1819;13;1;;quake period only
-Suriyeli;1804;13;;;
+Suriyeli;1804;13;1;;quake period only
 Christian Atsu;1789;13;1;;quake period only
-Selçuk Bayraktar;1786;13;;;
-Deniz Baykal;1784;13;;;
-Amin;1774;13;;;
+Selçuk Bayraktar;1786;13;1;;quake period only
+Deniz Baykal;1784;13;1;;quake period only
+Amin;1774;13;?;generic religious word, the main peak (17-19 Feb) coincides with Friday and Miraç Kandili;
 #hatayyardimbekliyor;1737;13;1;;
-Asker;1728;13;;;
+Asker;1728;13;1;;quake period only
 #okullaracilsin;1688;13;1;;
-İnsanlar;1645;13;;;
-Bağışla;1642;13;;;
-Ecevit;1616;13;;;
-Vergiden;1615;13;;;
-Taklit;1603;13;;;
-Allah'ım;1586;13;;;
-Madonna;1579;13;;;
-Rabbim;1574;13;;;
-#secimlerertelenemez;1572;13;;;
-Messi;1557;13;;;
-Ronaldo;1535;13;;;
-Ahmet Nur Çebi;1524;13;;;
-#50milyar;1504;13;;;
-Yazıklar;1497;13;;;
-#Turkey;1487;13;;;
-Islam;1482;13;;;
-Mehmet Akif Ersoy;1482;13;;;
-#tahaduymaz;1481;13;;;
-#yurtlar;1476;13;;;
-SES VAR;1462;13;;;
-Gökhan;1462;13;;;
-Elinize;1427;13;;;
-Merkez Bankası;1422;13;;;
-Birlikte Güçlüyüz;1421;13;;;
-Ahmet Suat Özyazıcı;1418;13;;;
-#EnkazKaldırmaDurmalı;1406;13;;;
-Thanks to Türkiye;1392;13;;;
-Nedim;1390;13;;;
-Ahmet Hakan;1373;13;;;
-Hacı;1370;13;;;
-Sela;1358;13;;;
-Türkiye Tek Yürek;1327;13;;;
-Gülbin Tosun;1317;13;;;
-Ayet;1317;13;;;
-İngiliz;1304;13;;;
-Lütfü Savaş;1294;13;;;
-Ateşi;1271;13;;;
-Teyitli;1267;13;;;
-Didem;1264;13;;;
-#BeniDeNotEt;1261;13;;;
-Furkan;1254;13;;;
-Beraberiz Türkiye;1248;13;;;
-Osman Gökçek;1248;13;;;
-Gökhan Zan;1244;13;;;
-Oktay Kaynarca;1226;13;;;
-#yagma;1225;13;;;
-Evlatlık;1219;13;;;
-#Proteo;1205;13;;;
-Dybala;1200;13;;;
-Yeni Çamoluk Otomotiv;1199;13;;;
-#isiaskatilleritutuklansın;1192;13;;;
-McDonald;1182;13;;;
-Ersan Şen;1163;13;;;
-Ellerin;1156;13;;;
-Kızlarİçin PedGönderin;1155;13;;;
-#mersinkyk;1150;13;;;
-Şartsız;1147;13;;;
-Kenan İmirzalıoğlu;1147;13;;;
-Celal Şengör;1146;13;;;
-#hatayiskenderun;1140;13;;;
-Kamu;1127;13;;;
-Ağustos;1126;13;;;
-Merdivenden;1124;13;;;
-Erzin;1111;13;;;
-#pazar;1107;13;;;
-Fuat Oktay;1101;13;;;
-Depremin 11;1096;13;;;
-Fulya Öztürk;1086;13;;;
-#polis;1073;13;;;
-Arkadaşımın;1062;13;;;
-Doğum;1059;13;;;
-#MeclisGörevininBaşına;1048;13;;;
-Pervin Buldan;1048;13;;;
-Yoktu;1043;13;;;
-Fatma Şahin;1026;13;;;
-TahaDuymaza AcilYardım;1025;13;;;
-Don't Lie;1023;13;;;
-Geçmiş;1022;13;;;
-Başın;1015;13;;;
-#AdıyamanYardımBekliyor;1005;13;;;
-#SeçimlerErtelenemez;992;13;;;
-Kader;989;13;;;
-Başımız;984;13;;;
-#acildeprem;973;13;;;
-Karsu;969;13;;;
-Juan Valdez;966;13;;;
-Tansu Çiller;958;13;;;
-Elleriniz;957;13;;;
-Kahramanmaraş'ta 5.1;956;13;;;
-#HalukLeventYalnızDeğildir;947;13;;;
-Suriyeliler;940;13;;;
-Tüm İslam;930;13;;;
-#Sharbi;928;13;;;
-Helal;919;13;;;
-Eray;918;13;;;
-Fox Tv;912;13;;;
-Yasin;910;13;;;
-Çarşı;907;13;;;
-Nasuh Mahruki;905;13;;;
-Mavi;902;13;;;
-Habertürk;899;13;;;
-AÇIK AÇIK PED;893;13;;;
-Hülya Avşar;891;13;;;
-Allah'tan;888;13;;;
-#AhbapDernegi;883;13;;;
-Yoruldum;879;13;;;
-#istifa;877;13;;;
-Mutlu;872;13;;;
-Arda Turan;863;13;;;
-Arda Güler;858;13;;;
-DepremBölgesine SuGötürün;854;10;;;
-Zakharyan;846;13;;;
-Şeyma;839;13;;;
-OHAL;839;13;;;
-Neslihan Kılıç;837;13;;;
-#TwitteriAcin;832;13;;;
-Fakir;829;13;;;
-Osman;829;13;;;
-Dayanışma Vakti;828;13;;;
-#toplanan;827;13;;;
+İnsanlar;1645;13;1;;quake period only
+Bağışla;1642;13;1;;
+Ecevit;1616;13;1;;quake period only
+Vergiden;1615;13;1;;
+Taklit;1603;13;1;;
+Allah'ım;1586;13;1;;quake period only
+Madonna;1579;13;1;;quake period only
+Rabbim;1574;13;1;;quake period only
+#secimlerertelenemez;1572;13;1;;
+Messi;1557;13;1;;quake period only
+Ronaldo;1535;13;1;;quake period only
+Ahmet Nur Çebi;1524;13;1;;quake period only
+#50milyar;1504;13;1;;
+Yazıklar;1497;13;1;;quake period only
+#Turkey;1487;13;1;;quake period only
+Islam;1482;13;1;;quake period only
+Mehmet Akif Ersoy;1482;13;1;;quake period only
+#tahaduymaz;1481;13;1;;
+#yurtlar;1476;13;1;;
+SES VAR;1462;13;1;;
+Gökhan;1462;13;1;probably Gökhan Özoğuz, trended right after his full name on 12 Feb;quake period only
+Elinize;1427;13;1;;quake period only
+Merkez Bankası;1422;13;1;;quake period only
+Birlikte Güçlüyüz;1421;13;1;;
+Ahmet Suat Özyazıcı;1418;13;0;;
+#EnkazKaldırmaDurmalı;1406;13;1;;
+Thanks to Türkiye;1392;13;1;;
+Nedim;1390;13;1;probably Nedim Şener (journalist), his article on AFAD and Haluk Levent's aid work drew attention (13 Feb);quake period only
+Ahmet Hakan;1373;13;1;;quake period only
+Hacı;1370;13;1;probably Hacı Yakışıklı, his post about Ahbap and Haluk Levent (10 Feb), trended while 'Ahbap' was #1;quake period only
+Sela;1358;13;1;;quake period only
+Türkiye Tek Yürek;1327;13;1;;
+Gülbin Tosun;1317;13;1;;
+Ayet;1317;13;1;;quake period only
+İngiliz;1304;13;1;;quake period only
+Lütfü Savaş;1294;13;1;;quake period only
+Ateşi;1271;13;1;;quake period only
+Teyitli;1267;13;1;;
+Didem;1264;13;1;probably Didem Arslan, her earthquake programme, trended 14-15 Feb;
+#BeniDeNotEt;1261;13;1;;
+Furkan;1254;13;1;probably 'Furkan Apartmanı' (building in earthquake news, Gaziantep, trended Feb 17-19;
+Beraberiz Türkiye;1248;13;1;;
+Osman Gökçek;1248;13;1;;quake period only
+Gökhan Zan;1244;13;1;;quake period only
+Oktay Kaynarca;1226;13;1;;quake period only
+#yagma;1225;13;1;;quake period only
+Evlatlık;1219;13;1;;
+#Proteo;1205;13;1;;
+Dybala;1200;13;1;;quake period only
+Yeni Çamoluk Otomotiv;1199;13;1;;
+#isiaskatilleritutuklansın;1192;13;1;;
+McDonald;1182;13;1;;quake period only
+Ersan Şen;1163;13;1;;quake period only
+Ellerin;1156;13;1;probably from 'ellerinize sağlık' (thanks to rescue teams), trended 7-12 Feb;quake period only
+Kızlarİçin PedGönderin;1155;13;1;;
+#mersinkyk;1150;13;1;;
+Şartsız;1147;13;1;probably from 'Şartsız Bağış' (unconditional donation), which trended at the same time;quake period only
+Kenan İmirzalıoğlu;1147;13;1;;quake period only
+Celal Şengör;1146;13;1;;quake period only
+#hatayiskenderun;1140;13;1;;
+Kamu;1127;13;1;;quake period only
+Ağustos;1126;13;1;probably refers to the 17 August 1999 Marmara earthquake (comparisons with 6 Feb);quake period only
+Merdivenden;1124;13;1;;
+Erzin;1111;13;1;;
+#pazar;1107;13;0;;
+Fuat Oktay;1101;13;1;;quake period only
+Depremin 11;1096;13;1;;
+Fulya Öztürk;1086;13;1;;quake period only
+#polis;1073;13;1;;quake period only
+Arkadaşımın;1062;13;1;;
+Doğum;1059;13;1;;quake period only
+#MeclisGörevininBaşına;1048;13;1;;quake period only
+Pervin Buldan;1048;13;1;;quake period only
+Yoktu;1043;13;?;"generic word, trended 13 Feb 16:15 - 14 Feb 11:00 (also 22-23 Jan), source phrase unclear (a later 'devlet yoktu' remark does not match the timing)""";quake period only
+Fatma Şahin;1026;13;1;;quake period only
+TahaDuymaza AcilYardım;1025;13;1;;
+Don't Lie;1023;13;1;;
+Geçmiş;1022;13;1;;quake period only
+Başın;1015;13;1;;quake period only
+#AdıyamanYardımBekliyor;1005;13;1;;
+#SeçimlerErtelenemez;992;13;1;reaction to calls to postpone the elections after the earthquake (e.g. Bülent Arınç, 13 Feb;
+Kader;989;13;1;;
+Başımız;984;13;1;;quake period only
+#acildeprem;973;13;1;;
+Karsu;969;13;1;;quake period only
+Juan Valdez;966;13;1;coffee chain, food and drink aid in the quake zone, donated its 14 Feb revenue to survivors, trended 9-15 Feb;
+Tansu Çiller;958;13;1;;quake period only
+Elleriniz;957;13;1;probably from 'ellerinize sağlık' (thanks to rescue teams), trended 7-12 Feb;quake period only
+Kahramanmaraş'ta 5.1;956;13;1;;
+#HalukLeventYalnızDeğildir;947;13;1;;
+Suriyeliler;940;13;1;;quake period only
+Tüm İslam;930;13;0;rom kandil greetings ('Tüm İslam alemi...'), trends on kandil nights;
+#Sharbi;928;13;?;trended 19 Feb 00:27-15:52 in all 13 lists, reason unclear, neighbours mixed (aftershock topics and unrelated ones;
+Helal;919;13;1;probably from 'helal olsun' (praise for rescuers and helpers), trended only 7-11 Feb;
+Eray;918;13;?;trended 18-20 Feb (also 21-22 Jun), first in Konya, possibly Eray Can Özkenar (streamer) or Eray Özyağcı, not confirmed;quake period only
+Fox Tv;912;13;1;;quake period only
+Yasin;910;13;1;;quake period only
+Çarşı;907;13;1;;quake period only
+Nasuh Mahruki;905;13;1;;
+Mavi;902;13;?;trended 16-17 Feb, right after the 'Türkiye Tek Yürek' campaign (neighbours: #50milyar, 115 Milyar), likely related to donations, not confirmed;quake period only
+Habertürk;899;13;1;;quake period only
+AÇIK AÇIK PED;893;13;1;;
+Hülya Avşar;891;13;1;;quake period only
+Allah'tan;888;13;1;probably from 'Allah'tan rahmet' (condolences), trends after disasters all year, quake wave on 6 Feb;quake period only
+#AhbapDernegi;883;13;1;;quake period only
+Yoruldum;879;13;1;;
+#istifa;877;13;1;;quake period only
+Mutlu;872;13;?;trended 19-20 Feb (Sunday), first in Diyarbakır, overlapping with 'Aşk Kazandı’, reason unclear, also trends on holidays and New Year;quake period only
+Arda Turan;863;13;1;;quake period only
+Arda Güler;858;13;1;;quake period only
+DepremBölgesine SuGötürün;854;10;1;;
+Zakharyan;846;13;0;;
+Şeyma;839;13;1;"probably a person in earthquake news (victim or rescue story); trended 10 Feb";
+OHAL;839;13;1;;quake period only
+Neslihan Kılıç;837;13;1;;
+#TwitteriAcin;832;13;1;;
+Fakir;829;13;1;;quake period only
+Osman;829;13;0;;
+Dayanışma Vakti;828;13;1;;quake period only
+#toplanan;827;13;1;;
 Tanju;821;13;;;
 Filiz;817;13;;;
 Berk;811;13;;;
@@ -187,11 +187,11 @@ Josef;765;13;;;
 20 Şubat;762;13;;;
 Eline;760;13;;;
 #DevletiminYanındayım;760;13;;;
-#ahbab;754;13;;;
+#ahbab;754;13;1;Ahbap (aid association founded by Haluk Levent), spelled 'ahbab', earthquake aid work, trended 10-11 Feb;
 Dünya Bankası;745;13;;;
 her zaman umut;741;13;;;
 Fazıl;738;13;;;
-TahaDuymazdan HaberBekliyoruz;735;13;;;
+TahaDuymazdan HaberBekliyoruz;735;13;1;;
 #yapmayın;733;13;;;
 Orhan;727;13;;;
 Barzani;726;13;;;
@@ -227,7 +227,7 @@ Didem Arslan;668;13;;;
 İçişleri Bakanı Süleyman Soylu;666;13;;;
 Kişi;664;13;;;
 #TSKsahaya;663;13;;;
-TahaDuymaza OperatorDestegi;663;13;;;
+TahaDuymaza OperatorDestegi;663;13;1;;
 kadir sütçü;661;13;;;
 Erişim;659;13;;;
 RTÜK;658;13;;;
@@ -241,7 +241,7 @@ Suriye'ye;649;13;;;
 AFAD;648;13;;;
 Tarkan;645;13;;;
 Cumaya;643;13;;;
-#isiasgizliliğikaldırılsın;641;13;;;
+#isiasgizliliğikaldırılsın;641;13;1;;
 Özgür Özel;639;13;;;
 Naci Görür;639;13;;;
 İlkay;637;13;;;
